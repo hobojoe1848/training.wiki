@@ -1,7 +1,7 @@
 This is the Developer Bucket List created by [Ginny Fahs](https://blog.prototypr.io/wondering-if-youre-a-real-developer-yet-try-making-a-bucket-list-281275482155) which I thought would be fun to try tracking!
 
 
-[ ]Open the computer’s terminal
+-[ ]Open the computer’s terminal
 [ ]Use a text editor (bonus points if you have a specific reason for choosing it)
 [ ]Use some keyboard shortcuts
 [ ]Write tests for your code
